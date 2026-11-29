@@ -3,3 +3,4 @@ app_tag: "f4e8c1536f09ec37266897fe5ea98f9f3a85b39a"
 app_container_name: "devops-ci-app"
 app_host_port: 5000
 app_internal_port: 5000
+app_recreate: true

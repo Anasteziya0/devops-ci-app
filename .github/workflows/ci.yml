@@ -133,7 +133,7 @@ jobs:
       - name: Deploy with Ansible
         working-directory: ansible
         run: |
-          ansible-playbook site.yml -e "app_tag=${{ github.sha }}"
+          ansible-playbook site.yml -e "app_tag=${{ github.sha }}" -e "app_force_recreate=false"
       - name: Check through Nginx
         run: |
           for i in {1..30}; do

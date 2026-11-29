@@ -31,3 +31,8 @@
   until: >
     (app_health.status | default(-1)) == 200 and
     (app_health.json | default({})).get("status") == "ok"
+
+- name: Reload Nginx to pick up new container
+  ansible.builtin.service:
+    name: nginx
+    state: reloaded
